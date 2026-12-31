@@ -1,0 +1,11 @@
+sex,diagnosis,glucose,notes,age_band,length_of_stay_days,admission_year,zip3,patient_key
+F,Diabetes,180,[NAME] [NAME] reports high glucose. Call [PHONE] or [EMAIL] to confirm.,35-49,4,2024,013,49da50c26c96
+M,Hypertension,110,"[NAME] [NAME], ID [ID], stable. Follow-up in 2 weeks.",50-64,3,2024,100,a61228f155d5
+F,Diabetes,165,[NAME] [NAME] started new medication. Contact phone [PHONE].,18-34,3,2024,013,53d17fd610f9
+F,Diabetes,150,Patient doing well.,35-49,2,2024,013,9900f7af973d
+M,Hypertension,105,Routine follow-up scheduled.,50-64,4,2024,100,126172169795
+F,Asthma,98,[NAME] reports mild symptoms.,18-34,1,2024,013,241ccf034783
+M,Hypertension,115,[NAME] [NAME] missed appointment.,50-64,3,2024,100,f3fc1917c22d
+F,Diabetes,190,Blood sugar high on arrival.,35-49,4,2024,013,816b747ec2fc
+F,Asthma,101,Routine follow-up scheduled.,18-34,3,2024,013,d953eb4d163b
+M,Hypertension,108,Routine follow-up scheduled.,50-64,4,2024,100,f109886cfecc
